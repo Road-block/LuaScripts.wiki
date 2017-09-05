@@ -1,4 +1,3 @@
-# Home
 This wiki is the main source of documentation for scripters working with the Lua Scripting system.
 
 ## Quick Navigation
