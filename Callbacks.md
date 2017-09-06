@@ -45,7 +45,7 @@ Registering callback functions is done by calling one of two global functions in
 |26|LUA_EVENT_MAX_COUNT||
 #### goid
    `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
-##### gameobject eventid
+##### gameobject eventid(s)
 | id|description|arguments|
 |--------|--------|---------|
 |1|GO_LUA_EVENT_INITIALIZE_GAMEOBJECT||
