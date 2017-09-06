@@ -9,12 +9,12 @@ Scripts are parsed, Callback functions collected and attached to a **game entity
 Subsequent registrations will overwrite the previous callback.
 
 Registering callback functions is done by calling one of two global functions in the Lua Script.
-- **RegisterUnitEvent**([unitid](#unitid),[eventid](#eventid),[func](#func))
-- **RegisterGameObjectEvent**([goid](#goid),[eventid](#eventid),[func](#func))
+- **RegisterUnitEvent**([unitid](#unitid),[eventid](#unitid-eventids),[func](#func))
+- **RegisterGameObjectEvent**([goid](#goid),[eventid](#goid-eventids),[func](#func))
 
 #### unitid
    `int` : npcid (example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
-#### unit eventid
+##### unitid eventid(s)
 | id|description|arguments|
 |--------|--------|---------|
 |1|LUA_EVENT_INITIALIZE_CREATURE||
@@ -45,7 +45,7 @@ Registering callback functions is done by calling one of two global functions in
 |26|LUA_EVENT_MAX_COUNT||
 #### goid
    `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
-#### gameobject eventid
+##### gameobject eventid
 | id|description|arguments|
 |--------|--------|---------|
 |1|GO_LUA_EVENT_INITIALIZE_GAMEOBJECT||
