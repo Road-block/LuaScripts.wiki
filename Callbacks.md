@@ -2,7 +2,7 @@
 ### Overview
 The entry point of a Lua script is registering one or more callback functions to a **game entity** : **event** pair.  
 
-Scripts are parsed, Callback functions collected and attached to a **game entity** to be called when execution passes from the registered event with event specific arguments passed into the callback function.  
+Scripts are parsed, Callback functions collected and attached to a **game entity** to be called when core execution passes from the registered event. Event specific arguments are passed into the callback function.  
 
 **Warning**: Only one callback function can be registered to a specific **game entity**:**event** pair.  
 Subsequent registrations will overwrite the previous callback.
