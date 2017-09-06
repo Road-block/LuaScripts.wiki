@@ -1,4 +1,7 @@
-This wiki is the main source of documentation for scripters working with the Lua Scripting system.
+This wiki is the main source of documentation for scripters working with the Lua Scripting system.  
+
+Lua scripts are uploaded to the server filesystem in a specific folder or subfolders within.  
+Scripts are parsed in filesystem alphabetic order.
 
 ## Quick Navigation
 | Callbacks | Unit Methods | GameObject Methods | Spell Methods | QuestlogEntry Methods |
