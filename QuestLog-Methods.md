@@ -1,1 +1,1 @@
-reserved
+## [Home](Home) > QuestLog Methods
