@@ -3,9 +3,10 @@
 The entry point of a Lua script is registering one or more callback functions to a **game entity** : **event** pair.  
 That is where execution starts.
 
-Scripts are parsed, Callback functions collected and attached to a **game entity** to be called when execution passes from the specified event.  
-Only one callback function can be registered to a specific **game entity**:**event** pair.  
-**Warning**: Subsequent registrations will overwrite the previous callback.
+Scripts are parsed, Callback functions collected and attached to a **game entity** to be called when execution passes from the specified event with specific arguments passed in.  
+
+**Warning**: Only one callback function can be registered to a specific **game entity**:**event** pair.  
+Subsequent registrations will overwrite the previous callback.
 
 Registering callback functions is done by calling one of two global functions in the Lua Script.
 - **RegisterUnitEvent**([unitid](#unitid),[eventid](#eventid),[func](#func))
@@ -13,9 +14,7 @@ Registering callback functions is done by calling one of two global functions in
 
 #### unitid
    `int` : npcid (example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
-#### goid
-   `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
-#### eventid
+#### unit eventid
 | id|description|arguments|
 |--------|--------|---------|
 |1|LUA_EVENT_INITIALIZE_CREATURE||
@@ -24,30 +23,41 @@ Registering callback functions is done by calling one of two global functions in
 |4|LUA_EVENT_TERMINATE_COMBAT||
 |5|LUA_EVENT_ON_HEALTH_PERCENT||
 |6|LUA_EVENT_ON_DAMAGE_DEALT||
-|7|LUA_EVENT_INITIALIZE_CREATURE||
-|8|LUA_EVENT_INITIALIZE_CREATURE||
-|9|LUA_EVENT_INITIALIZE_CREATURE||
-|10|LUA_EVENT_INITIALIZE_CREATURE||
-|11|LUA_EVENT_INITIALIZE_CREATURE||
-|12|LUA_EVENT_INITIALIZE_CREATURE||
-|13|LUA_EVENT_INITIALIZE_CREATURE||
-|14|LUA_EVENT_INITIALIZE_CREATURE||
-|15|LUA_EVENT_INITIALIZE_CREATURE||
-|16|LUA_EVENT_INITIALIZE_CREATURE||
-|17|LUA_EVENT_INITIALIZE_CREATURE||
-|18|LUA_EVENT_INITIALIZE_CREATURE||
-|19|LUA_EVENT_INITIALIZE_CREATURE||
-|20|LUA_EVENT_INITIALIZE_CREATURE||
-|21|LUA_EVENT_INITIALIZE_CREATURE||
-|22|LUA_EVENT_INITIALIZE_CREATURE||
-|23|LUA_EVENT_INITIALIZE_CREATURE||
-|24|LUA_EVENT_INITIALIZE_CREATURE||
-|25|LUA_EVENT_INITIALIZE_CREATURE||
+|7|LUA_EVENT_ON_PHYSICAL_ATTACK||
+|8|LUA_EVENT_ON_SPELL_CAST||
+|9|LUA_EVENT_ON_DAMAGE_TAKEN||
+|10|LUA_EVENT_ON_PHYSICAL_DAMAGE_TAKEN||
+|11|LUA_EVENT_ON_SPELL_TAKEN||
+|12|LUA_EVENT_ON_SPELL_DAMAGE_TAKEN||
+|13|LUA_EVENT_ON_TARGET_DEATH||
+|14|LUA_EVENT_ON_REACH_WAYPOINT||
+|15|LUA_EVENT_ON_REACH_HOME||
+|16|LUA_EVENT_ON_INITIALIZE_QUEST||
+|17|LLUA_EVENT_ON_CONCLUDE_QUEST||
+|18|LUA_EVENT_ON_RECEIVE_EMOTE||
+|19|LUA_EVENT_ON_GOSSIP_REQUEST||
+|20|LUA_EVENT_ON_AURA_ADDED||
+|21|LUA_EVENT_ON_AURA_REMOVED||
+|22|LUA_EVENT_ON_HANDLE_EVENT||
+|23|LUA_EVENT_AI_UPDATE||
+|24|LUA_EVENT_ON_DESTRUCTION||
+|25|LUA_EVENT_CLEAR_SCRIPT||
+|26|LUA_EVENT_MAX_COUNT||
+#### goid
+   `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
+#### gameobject eventid
+
 #### func
    `function` : function_reference (\***recommended**)  
    `string`: "functionname" (only works when the function declaration is in the global namespace \*_not recommended_)
 
 ### Example
 ```Lua
-
+local Script = {}
+function Script.OnHealthPercent(Unit, hpPerc)
+  if hpPerc < 50 then
+    Unit:SendEmote(8) -- Beg
+  end
+end
+RegisterUnitEvent(2572, 5, Script.OnHealthPercent) -- Drywhisker Kobold, LUA_EVENT_ON_HEALTH_PERCENT, function_reference
 ```
