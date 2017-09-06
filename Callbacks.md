@@ -46,7 +46,16 @@ Registering callback functions is done by calling one of two global functions in
 #### goid
    `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
 #### gameobject eventid
-
+| id|description|arguments|
+|--------|--------|---------|
+|1|GO_LUA_EVENT_INITIALIZE_GAMEOBJECT||
+|2|GO_LUA_EVENT_TERMINATE_GAMEOBJECT||
+|3|GO_LUA_EVENT_ACTIVATE_GAMEOBJECT||
+|4|GO_LUA_EVENT_AI_UPDATE||
+|5|GO_LUA_EVENT_DESTROY_GAMEOBJECT||
+|6|GO_LUA_EVENT_ON_INITIALIZE_QUEST||
+|7|GO_LUA_EVENT_ON_CONCLUDE_QUEST||
+|8|GO_LUA_EVENT_MAX_COUNT||
 #### func
    `function` : function_reference (\***recommended**)  
    `string`: "functionname" (only works when the function declaration is in the global namespace \*_not recommended_)
@@ -59,5 +68,6 @@ function Script.OnHealthPercent(Unit, hpPerc)
     Unit:SendEmote(8) -- Beg
   end
 end
-RegisterUnitEvent(2572, 5, Script.OnHealthPercent) -- Drywhisker Kobold, LUA_EVENT_ON_HEALTH_PERCENT, function_reference
+-- Drywhisker Kobold, LUA_EVENT_ON_HEALTH_PERCENT, function_reference
+RegisterUnitEvent(2572, 5, Script.OnHealthPercent) 
 ```
