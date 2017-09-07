@@ -1,1 +1,35 @@
 ## [Home](Home) > [Unit Methods](Units-Home) > Unit Field Methods
+
+* GetHealthPct
+* SetHealthPct
+* GetManaPct
+* SetManaPct
+* IsPlayer
+* IsCreature
+* IsPet
+* SetUnitFlags
+* SetPlayerFlags
+* SetNpcFlags
+* SetDynamicFlags
+* SetStandState
+* GetGuid
+* GetRace
+* GetClass
+* GetLevel
+* IsDead
+* IsCasting
+* IsInCombat
+* IsMoving
+* IsInWater
+* IsInFront
+* IsInBack
+* IsInArc
+* IsPacified
+* IsStunned
+* IsFeared
+* IsConfused
+* IsPoisoned
+* IsRooted
+* IsHostile
+* IsFriendly
+* IsAttackable

@@ -1,1 +1,34 @@
 ## [Home](Home) > [Unit Methods](Units-Home) > Script Methods
+
+* GetDisplay
+* SetDisplay
+* GetNativeDisplay
+* SetInvisible
+* SetInvincible
+* SetTargetable
+* IsKillable
+* SetIsKillable
+* Despawn
+* PlaySoundToSet
+* PlaySoundToPlayer
+* GetScriptedPlayerTarget
+* SetScriptedPlayerTarget
+* GetScriptedUnitTarget
+* SetScriptedUnitTarget
+* SetTemporaryFaction
+* ClearTemporaryFaction
+* AddCreatureForQuest
+* RemoveCreatureForQuest
+* SetCharmedBy
+* RemoveCharmedBy
+* SetGuardianForUnit
+* CleanTemporaryState
+* SpawnCreatureAtObject
+* SpawnCreatureAtPosition
+* SpawnGameObjectAtObject
+* SpawnGameObjectAtPosition
+* InitNewAIType
+* StartCombat
+* SetScriptPhase
+* GetScriptPhase
+* IsScriptPhase 
