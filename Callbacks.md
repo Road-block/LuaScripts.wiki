@@ -12,7 +12,7 @@ Registering callback functions is done by calling one of two global functions in
 - **RegisterGameObjectEvent**([goid](#goid),[eventid](#gameobject-eventids),[func](#func))
 
 #### unitid
-   `int` : npcid (example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
+   `number` : npcid (example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
 ##### unit eventid(s)
 | id|description|arguments|
 |--------|--------|---------|
@@ -43,7 +43,7 @@ Registering callback functions is done by calling one of two global functions in
 |25|LUA_EVENT_CLEAR_SCRIPT||
 |26|LUA_EVENT_MAX_COUNT||
 #### goid
-   `int` : goid (example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
+   type: `number` (goid example [105172](http://db.vanillagaming.org/?object=105172) for Agamand Weapon Rack)
 ##### gameobject eventid(s)
 | id|description|arguments|
 |--------|--------|---------|
@@ -56,8 +56,8 @@ Registering callback functions is done by calling one of two global functions in
 |7|GO_LUA_EVENT_ON_CONCLUDE_QUEST||
 |8|GO_LUA_EVENT_MAX_COUNT||
 #### func
-   `function` : function_reference (\***recommended**)  
-   `string`: "functionname" (only works when the function declaration is in the global namespace \*_not recommended_)
+   type: `function` function_reference (\***recommended**)  
+   type: `string` "functionname" (only works when the function declaration is in the global namespace \*_not recommended_)
 
 ### Example
 ```Lua
