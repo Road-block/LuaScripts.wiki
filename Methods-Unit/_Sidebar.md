@@ -1,6 +1,6 @@
 ### [[Home|Home]]
 
-#### [Units](Units-Home)
+#### [Unit Methods](Units-Home)
 
 * [[Chat|Units-Chat]] 
 * [[Spells|Units-Spell]]
