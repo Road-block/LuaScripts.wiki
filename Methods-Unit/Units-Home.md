@@ -11,7 +11,7 @@ According to the effect they have on the unit behavior these are grouped in.
 * [[Script Methods|Units-Scripts]]
 * [[AI Methods|Units-UnitAI]]
 
-| Legend | Category |
+| Legend | Applies To|
 |--------|--------|
 |<img src="Media/Unit.png" alt="Player" height="30px" align="top"/>|Player|
 |<img src="Media/Creature.png" alt="Creature" height="30px" align="top"/>|Creature|
