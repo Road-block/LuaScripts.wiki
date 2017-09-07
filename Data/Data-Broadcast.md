@@ -1,5 +1,5 @@
 ## [Home](Home) > [Data](Data-Home) > Broadcast Text
 
-Source: DataBase (broadcast_text)
+Source: Database (broadcast_text)
 
 **Unlisted**
