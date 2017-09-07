@@ -2,5 +2,5 @@
 
 #### [Callbacks](Callbacks-Home)
 
-* [[Registration Parameters|Callbacks-Paremeters]] 
+* [[Registration Parameters|Callbacks-Parameters]] 
 * [[Event Arguments|Callback-Event-Args]]
