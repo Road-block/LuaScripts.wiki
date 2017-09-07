@@ -1,6 +1,6 @@
 ## [Home](Home) > [Unit Methods](Units-Home) > Chat Methods
 
-* [Unit](Callback-Event-Args#unittype-entity):SendScriptTextById(TextType,TextId)<img src="Media/Unit-Creature.png" alt="both" height="25px" align="middle"/>
+* [Unit](Callback-Event-Args#unittype-entity):SendScriptTextById(TextType,TextId)<img src="Media/Unit-Creature.png" alt="both" height="25px" align="bottom"/>
 * [Unit](Callback-Event-Args#unittype-entity):SendScriptTextToPlayerById(Player,TextType,TextId)<img src="Media/Unit-Creature.png" alt="both" height="25px"/>
 * [Unit](Callback-Event-Args#unittype-entity):SendScriptTextWithTarget(Player,TextType,TextId)<img src="Media/Unit-Creature.png" alt="both" height="25px"/>
 * [Unit](Callback-Event-Args#unittype-entity):SendEmoteToPlayer(Player,EmoteId)<img src="Media/Creature.png" alt="creatures" height="25px"/>
