@@ -15,7 +15,7 @@
 |5|LUA_EVENT_ON_HEALTH_PERCENT|[Unit](Callback-Event-Args#unittype-entity),[hpPerc](Callback-Event-Args#number)|
 |6|LUA_EVENT_ON_DAMAGE_DEALT|[Unit](Callback-Event-Args#unittype-entity),[Target](Callback-Event-Args#unittype-entity)|
 |7|LUA_EVENT_ON_PHYSICAL_ATTACK|[Unit](Callback-Event-Args#unittype-entity),[Target](Callback-Event-Args#unittype-entity)|
-|8|LUA_EVENT_ON_SPELL_CAST|[Unit](Callback-Event-Args#unittype-entity),[Spell]((Callback-Event-Args#spelltype-entity),[Target](Callback-Event-Args#unittype-entity)|
+|8|LUA_EVENT_ON_SPELL_CAST|[Unit](Callback-Event-Args#unittype-entity),[Spell](Callback-Event-Args#spelltype-entity),[Target](Callback-Event-Args#unittype-entity)|
 |9|LUA_EVENT_ON_DAMAGE_TAKEN|[Unit](Callback-Event-Args#unittype-entity),[Attacker](Callback-Event-Args#unittype-entity),[Amount](Callback-Event-Args#number)|
 |10|LUA_EVENT_ON_PHYSICAL_DAMAGE_TAKEN|[Unit](Callback-Event-Args#unittype-entity),[Attacker](Callback-Event-Args#unittype-entity)|
 |11|LUA_EVENT_ON_SPELL_TAKEN|[Unit](Callback-Event-Args#unittype-entity),[Attacker](Callback-Event-Args#unittype-entity),[Spell](Callback-Event-Args#spelltype-entity)|
