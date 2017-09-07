@@ -1,7 +1,7 @@
 ## [Home](Home) > [CallBacks](Callbacks-Home) > Event Arguments
 
 - ### unittype entity
-  `userdata / table` has [methods]().
+  `userdata / table` has [[unit methods|Units-Home]].
   - Unit
   - Killer
   - Target
@@ -9,11 +9,11 @@
   - Player
 
 - ### gameobjecttype entity
-  `userdata / table` has [methods]().
+  `userdata / table` has [[gameobject methods|GameObjects-Home]].
   - Go
 
 - ### spelltype entity
-  `userdata / table` has [methods]().
+  `userdata / table` has [[spell methods|Spells-Home]].
   - Spell
 
 - ### number
