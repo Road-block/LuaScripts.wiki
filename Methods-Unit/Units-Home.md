@@ -1,8 +1,8 @@
 ## [Home](Home) > Unit Methods
 
-Methods can be called on Unit references passed in as arguments to the callback functions or acquired by calling other methods to affect their behavior.
+Methods can be called on Unit references passed in as arguments to the callback functions or acquired by calling other methods.
 
-According to the effect they have on the unit behavior these are grouped in.
+According to the effect they have on the unit behavior these can be grouped in.
 * [[Chat Methods|Units-Chat]] 
 * [[Spell Methods|Units-Spell]]
 * [[Attribute Methods|Units-UnitFields]]
