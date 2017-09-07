@@ -23,7 +23,7 @@
   - SpellId (eg. [15286](http://db.vanillagaming.org/?spell=15286))
   - WaypointId (id in a series of waypoint ids comprising a path)
   - QuestId (eg. [3103](http://db.vanillagaming.org/?quest=3103))
-  - EmoteId (eg. [100](https://github.com/satan666/WOW-UI-SOURCE/blob/master/FrameXML/ChatFrame.lua#L578))
+  - EmoteId (eg. [66](Data-Emotes))
   - AuraId  (eg. [1243](http://db.vanillagaming.org/?spell=1243))
   - GossipItem
   - mapScript
