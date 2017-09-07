@@ -13,6 +13,6 @@ According to the effect they have on the unit behavior these are grouped in.
 
 | Legend | Category |
 |--------|--------|
-|![Player](Media/Unit.png)|Player|
-|![Creature](Media/Creature.png)|Creature|
-|![Player & Creature](Media/Unit-Creature.png)|Both|
+|<img src="Media/Unit.png" alt="Player" height="30px" align="top"/>|Player|
+|<img src="Media/Creature.png" alt="Creature" height="30px" align="top"/>|Creature|
+|<img src="Media/Unit-Creature.png" alt="Player & Creature" height="30px" align="top"/>|Both|
