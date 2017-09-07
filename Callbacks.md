@@ -64,7 +64,7 @@ Registering callback functions is done by calling one of two global functions in
 local Script = {}
 function Script.OnHealthPercent(Unit, hpPerc)
   if hpPerc < 50 then
-    Unit:SendEmote(8) -- Beg
+    Unit:SendEmote(8) -- Beg emote id
   end
 end
 -- Drywhisker Kobold, LUA_EVENT_ON_HEALTH_PERCENT, function_reference
