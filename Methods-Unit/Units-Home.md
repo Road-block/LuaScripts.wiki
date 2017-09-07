@@ -10,3 +10,9 @@ According to the effect they have on the unit behavior these are grouped in.
 * [[Quest Methods|Units-Quest]]
 * [[Script Methods|Units-Scripts]]
 * [[AI Methods|Units-UnitAI]]
+
+| Legend | Category |
+|--------|--------|
+|![Player](Media/Unit.png)|Player|
+|![Creature](Media/Creature.png)|Creature|
+|![Player & Creature](Media/Unit-Creature.png)|Both|
