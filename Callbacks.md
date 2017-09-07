@@ -12,7 +12,7 @@ Registering callback functions is done by calling one of two global functions in
 - **RegisterGameObjectEvent**([goid](#goid),[eventid](#gameobject-eventids),[func](#func))
 
 #### unitid
-   `number` : npcid (example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
+   type: `number` (npcid example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
 ##### unit eventid(s)
 | id|description|arguments|
 |--------|--------|---------|
