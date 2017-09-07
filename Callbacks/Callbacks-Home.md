@@ -8,8 +8,8 @@ Scripts are parsed, Callback functions collected and attached to a **game entity
 Subsequent registrations will overwrite the previous callback.
 
 Registering callback functions is done by calling one of two global functions in the Lua Script.
-1. **RegisterUnitEvent**([unitid](Callbacks-Parameters#unitid),[eventid](Callbacks-Parameters#unit-eventids),[func](Callbacks-Parameters#func))
-2. **RegisterGameObjectEvent**([goid](Callbacks-Parameters#goid),[eventid](Callbacks-Parameters#gameobject-eventids),[func](Callbacks-Parameters#func))
+1. [**RegisterUnitEvent**(unitid,eventid,func)](Callbacks-Parameters#registeruniteventunitideventidfunc)
+2. [**RegisterGameObjectEvent**(goid,eventid,func)](Callbacks-Parameters#registergameobjecteventgoideventidfunc)
 
 ### Example
 ```Lua
