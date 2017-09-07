@@ -8,8 +8,8 @@ Scripts are parsed, Callback functions collected and attached to a **game entity
 Subsequent registrations will overwrite the previous callback.
 
 Registering callback functions is done by calling one of two global functions in the Lua Script.
-- **RegisterUnitEvent**([unitid](#unitid),[eventid](#unit-eventids),[func](#func))
-- **RegisterGameObjectEvent**([goid](#goid),[eventid](#gameobject-eventids),[func](#func))
+1. **RegisterUnitEvent**([unitid](#unitid),[eventid](#unit-eventids),[func](#func))
+2. **RegisterGameObjectEvent**([goid](#goid),[eventid](#gameobject-eventids),[func](#func))
 
 #### unitid
    type: `number` (npcid example [10840](http://db.vanillagaming.org/?npc=10840) for Argent Officer Pureheart)
