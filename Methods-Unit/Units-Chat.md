@@ -3,7 +3,7 @@
 * [Unit](Callback-Event-Args#unittype-entity):SendScriptTextById(TextType,TextId) <img src="Media/Unit-Creature.png" alt="both" height="25px" align="top"/>
 * [Unit](Callback-Event-Args#unittype-entity):SendScriptTextToPlayerById([Player](Callback-Event-Args#unittype-entity),TextType,TextId) <img src="Media/Unit-Creature.png" alt="both" height="25px" align="top"/>
 * [Unit](Callback-Event-Args#unittype-entity):SendScriptTextWithTarget([Player](Callback-Event-Args#unittype-entity),TextType,TextId) <img src="Media/Unit-Creature.png" alt="both" height="25px" align="top"/>
-* [Unit](Callback-Event-Args#unittype-entity):SendEmoteToPlayer([Player](Callback-Event-Args#unittype-entity),EmoteId) <img src="Media/Creature.png" alt="creatures" height="25px" align="top"/>
-* [Unit](Callback-Event-Args#unittype-entity):SetEmoteState(EmoteId) <img src="Media/Creature.png" alt="creatures" height="25px" align="top"/>
-* [Unit](Callback-Event-Args#unittype-entity):SendEmote(EmoteId) <img src="Media/Unit-Creature.png" alt="both" height="25px" align="top"/>
+* [Unit](Callback-Event-Args#unittype-entity):SendEmoteToPlayer([Player](Callback-Event-Args#unittype-entity),[EmoteId](Data-Emotes)) <img src="Media/Creature.png" alt="creatures" height="25px" align="top"/>
+* [Unit](Callback-Event-Args#unittype-entity):SetEmoteState([EmoteId](Data-Emotes)) <img src="Media/Creature.png" alt="creatures" height="25px" align="top"/>
+* [Unit](Callback-Event-Args#unittype-entity):SendEmote([EmoteId](Data-Emotes)) <img src="Media/Unit-Creature.png" alt="both" height="25px" align="top"/>
 * [Unit](Callback-Event-Args#unittype-entity):SetGossipText(TextId) <img src="Media/Creature.png" alt="creatures" height="25px" align="top"/>
