@@ -1,6 +1,8 @@
 ## [Home](Home) > [Data](Data-Home) > Emotes
 
 Source: **Emotes.dbc**
+ONESHOT_ : one time action
+STATE_ : perpetual
 
 | id | action |
 |--------|--------|
