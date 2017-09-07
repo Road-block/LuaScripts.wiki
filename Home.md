@@ -6,6 +6,6 @@ Scripts are parsed in filesystem alphabetic order.
 ## Quick Navigation
 | Callbacks | Unit Methods | GameObject Methods | Spell Methods | QuestlogEntry Methods |
 |--------|--------|--------|--------|--------|
-|![callbacks](Media/Callback-48.png)|![unit](https://github.com/Road-block/LuaScripts/raw/Docs/Unit-50.png)|![gameobject](https://github.com/Road-block/LuaScripts/raw/Docs/GameObject-50.png)|![spell](https://github.com/Road-block/LuaScripts/raw/Docs/Spells-50.png)|![quest](https://github.com/Road-block/LuaScripts/raw/Docs/Questlog-50.png)|
-|[[Registering Callbacks|Callbacks-Home]]|[Unit Methods](Unit-Methods)|[GameObject Methods](GameObject-Methods)|[Spell Methods](Spell-Methods)|[QuestLog Methods](QuestLog-Methods)|
+|![callbacks](Media/Callback-48.png)|![unit](Media/Unit-50.png)|![gameobject](Media/GameObject-50.png)|![spell](Media/Spells-50.png)|![quest](Media/Questlog-50.png)|
+|[[Registering Callbacks|Callbacks-Home]]|[[Unit Methods|Units-Home]]|[[GameObject Methods|GameObjects-Home]]|[[Spell Methods|Spells-Home]]|[[QuestLog Methods|QuestLog-Home]]|
 |Available callbacks and registration|Unit Methods Documentation|GameObject Methods Documentation|Spell Methods Documentation|QuestLog Entry Methods Documentation|
