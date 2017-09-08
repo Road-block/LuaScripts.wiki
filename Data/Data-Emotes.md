@@ -1,5 +1,5 @@
 ## [Home](Home) > [Data](Data-Home) > Emotes
-[Back](<a href="javascript:history.go(-1)">back</a>)
+[Back](<a href="javascript:history.back()"></a>)
 
 Source: **Emotes.dbc**
 
