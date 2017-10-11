@@ -16,6 +16,9 @@
   `userdata / table` has [[spell methods|Spells-Home]].
   - Spell
 
+- ### GossipItem
+  `userdata / table`
+
 - ### number
   Primitive that carries specific information in context. See below for details.
   - hpPerc (health percentage 1-100)
@@ -25,6 +28,5 @@
   - QuestId (eg. [3103](http://db.vanillagaming.org/?quest=3103))
   - EmoteId (eg. [66](Data-Emotes) "salute")
   - AuraId  (eg. [1243](http://db.vanillagaming.org/?spell=1243) "power word:fortitude")
-  - GossipItem
-  - mapScript
+  - mapScript (unused/not implemented)
   - timeDiff (time since last call into AIUpdate)
